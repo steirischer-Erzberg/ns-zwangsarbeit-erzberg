@@ -4,7 +4,7 @@ Zwischen 1938 und 1945 war der steirische Erzberg als Teil der *Reichswerke „H
 
 In den Jahren 2001 und 2002 entstand im Umfeld des Grazer **Forum Stadtpark** unter maßgeblicher Beteiligung des Autors **Günther Jacob** das Kunst- und Geschichtsprojekt *„Steirisches Erz“*. Das umfangreiche Recherche- und Dokumentationsarchiv wurde auf der Schweizer Web-Plattform *Populus* veröffentlicht. Da das historische Web-System aus technischen Gründen (fehlendes HTTPS, veraltetes Layout) von Suchmaschinen heute kaum noch angezeigt wird, bietet diese Seite ein kommentiertes Inhaltsverzeichnis samt Direktlinks zum Original und zur Sicherungskopie im Internet Archive.
 
-* **Zur Startseite des Archivs:** [Original auf Populus](http://populus.ch) | [Sicherung in der Wayback Machine](https://web.archive.org/web/*/http://populus.ch*)
+* **Zur Startseite des Archivs:** [Original auf Populus](http://guentherjacob.populus.ch/rub/34)) | [Sicherung in der Wayback Machine]([https://web.archive.org/web/*/http://populus.ch](https://web.archive.org/web/20050207195654/http://guentherjacob.populus.ch/rub/1*)
 
 ---
 
